@@ -1,0 +1,13 @@
+# Daily driver: q8 KV, 64K context, MTP on, 8 GiB RAM kept free, 8 CPU workers.
+healthCheckTimeout: 300
+
+models:
+  "qwen4-strata":
+    ttl: 900
+    cmd: >
+      engines\strata\control\bin\strata.cmd
+      serve
+      --profile "D:\My_Developments\Tools\Qwen4_Strata_Final\profiles\normal.json"
+      --engine strata
+      --host 127.0.0.1
+      --port ${PORT}

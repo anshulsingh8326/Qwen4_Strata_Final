@@ -1,0 +1,20 @@
+# This repo is documentation + configs only.
+# Rebuild/download the following using README.md.
+
+# Portable Strata control (213 MB, re-download the 60 MB release zip)
+engines/strata/control/
+
+# Generated pack, dense.bin (772 MB), tokenizer, indexes
+engines/strata/data/*
+!engines/strata/data/.gitkeep
+
+# Runtime logs
+logs/
+
+# Binaries and model data
+llama-swap.exe
+*.gguf
+*.bin
+*.zip
+*.tar.gz
+*.pdb

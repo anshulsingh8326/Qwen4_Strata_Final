@@ -1,0 +1,13 @@
+# Max speed: q8 KV, 64K context, MTP on, full expert arena (use when PC is idle).
+healthCheckTimeout: 300
+
+models:
+  "qwen4-strata-max":
+    ttl: 900
+    cmd: >
+      engines\strata\control\bin\strata.cmd
+      serve
+      --profile "D:\My_Developments\Tools\Qwen4_Strata_Final\profiles\max.json"
+      --engine strata
+      --host 127.0.0.1
+      --port ${PORT}
