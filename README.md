@@ -153,3 +153,5 @@ present and costs ~1 GB RAM and some VRAM.
 
 No model weights, no compiled engine, and no generated pack are included here
 by design.
+
+Replace My Folder locations to yours. I kept mine here just for my convinience.
